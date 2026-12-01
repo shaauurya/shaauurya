@@ -6,7 +6,7 @@
 
 <p align="left"> <img src="" alt="shaurya158" /> </p>
 
-- 🌱 I’m currently learning and **DevOps **
+- 🌱 I’m currently learning  **DevOps Engineering**
 
 - 📫 How to reach me **shaurya121216@gmail.com**
 
